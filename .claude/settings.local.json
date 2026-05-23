@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\windows 10\\\\vibecodingwebsite\" -Force)",
+      "Bash(Format-List -Property Name, PSIsContainer)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\windows 10\\\\vibecodingwebsite\" -Attributes !Hidden | Where-Object { $_.PSIsContainer })",
+      "PowerShell($json = Get-Content \"C:\\\\Users\\\\windows 10\\\\vibecodingwebsite\\\\package.json\" | ConvertFrom-Json; $json.dependencies | ConvertTo-Json)",
+      "PowerShell($json = Get-Content \"C:\\\\Users\\\\windows 10\\\\vibecodingwebsite\\\\package.json\" | ConvertFrom-Json; $json.devDependencies | ConvertTo-Json)",
+      "Bash(npx tsc *)",
+      "Bash(npx next *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
